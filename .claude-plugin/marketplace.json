@@ -1,0 +1,33 @@
+{
+  "name": "OAMD-marketplace",
+  "owner": {
+    "name": "yongfanbeta",
+    "email": "yongfanbeta@gmail.com"
+  },
+  "metadata": {
+    "description": "Open Artificial Intelligence Medical Database Skills - MIMIC-IV & eICU",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "eicu-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/yongfanbeta/eicu-skill.git"
+      },
+      "description": "Query the eICU Collaborative Research Database 2.0. Generates SQL and Python code for extracting ICU data (vital signs, labs, GCS, diagnoses) from PostgreSQL.",
+      "version": "1.0.0",
+      "strict": true
+    },
+    {
+      "name": "mimic-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/yongfanbeta/mimic-skill.git"
+      },
+      "description": "从 MIMIC-IV 重症监护数据库提取 ICU 患者数据（生命体征/实验室检查/诊断/合并症）。支持 SQL 和 Python (psycopg2) 两种查询方式。",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
